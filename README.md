@@ -1,16 +1,20 @@
-# formulaire_app
+# VGP Check
 
-A new Flutter project.
+Application mobile de contrôle technique, réalisée en freelance et utilisée en conditions réelles.
 
-## Getting Started
+L'utilisateur suit une checklist guidée, renseigne chaque point de contrôle, puis génère un rapport PDF qu'il peut partager directement.
 
-This project is a starting point for a Flutter application.
+## Fonctionnalités
+- Checklist de contrôle multicritère
+- Parcours guidé en 4 étapes
+- Génération automatique d'un rapport PDF
+- Partage du rapport par e-mail ou messagerie
 
-A few resources to get you started if this is your first Flutter project:
+## Technologies
+Flutter, Dart, pdf, share_plus
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Lancer le projet
+```bash
+flutter pub get
+flutter run
+```
